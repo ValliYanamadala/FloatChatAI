@@ -26,3 +26,29 @@ npm run dev
 # Run production build
 npm run build
 ```
+
+---
+
+## Original Frontend Development
+
+**Frontend Developer:** [Aasriya Satya Mathukumilli](https://github.com/Aasriya06)
+
+Designed and implemented the original React and Vite frontend for FloatChatAI.
+
+### Contributions
+
+- Designed the application interface and navigation.
+- Developed the Home, Explorer, Float Details, Analytics and Query Explanation pages.
+- Implemented interactive data visualization and float comparison interfaces.
+- Developed reusable UI components and application styling.
+- Implemented frontend API service utilities and local storage functionality.
+- Created the frontend baseline for subsequent backend integration.
+
+### Development History
+
+- Original frontend branch: `frontend/member4-final`
+- Original frontend commit: `0dad1ff`
+- Frontend integration commit: `274cc8f`
+
+The original frontend was subsequently extended through collaborative backend and live data integration.
+
